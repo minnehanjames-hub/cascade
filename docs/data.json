@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T17:43:21.057Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-02T00:40:25.107Z",
+  "date": "2026-12-02",
   "dataMode": "mixed",
   "mockSources": [
     "taiwan"
@@ -19,7 +19,7 @@
       "mock": true,
       "fetchedAt": null,
       "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "lastFetchAttempt": "2026-11-30T17:43:21.849Z"
+      "lastFetchAttempt": "2026-12-02T00:40:26.154Z"
     },
     "usgs": {
       "depth_m": 39.57,
@@ -77,13 +77,13 @@
         }
       ],
       "source_date": "2025-08-28",
-      "fetchedAt": "2026-11-30T17:43:21.534Z",
+      "fetchedAt": "2026-12-02T00:40:25.427Z",
       "stale": false,
       "mock": false,
       "error": null
     },
     "noaa": {
-      "oni": 2.46,
+      "oni": 2.51,
       "advisory_status": "El Niño Advisory",
       "la_nina_advisory_active": false,
       "el_nino_advisory_active": true,
@@ -114,11 +114,11 @@
         {
           "season": "ASO",
           "year": 2026,
-          "oni": 2.46
+          "oni": 2.51
         }
       ],
       "date": "ASO 2026",
-      "fetchedAt": "2026-11-30T17:43:21.431Z",
+      "fetchedAt": "2026-12-02T00:40:25.514Z",
       "stale": false,
       "mock": false,
       "error": null
