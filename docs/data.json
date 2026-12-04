@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T05:52:17.266Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T06:33:07.853Z",
+  "date": "2026-12-04",
   "dataMode": "mixed",
   "mockSources": [
     "taiwan"
@@ -19,7 +19,7 @@
       "mock": true,
       "fetchedAt": null,
       "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "lastFetchAttempt": "2026-12-03T05:52:17.995Z"
+      "lastFetchAttempt": "2026-12-04T06:33:08.641Z"
     },
     "usgs": {
       "depth_m": 39.57,
@@ -77,13 +77,13 @@
         }
       ],
       "source_date": "2025-08-28",
-      "fetchedAt": "2026-12-03T05:52:17.524Z",
+      "fetchedAt": "2026-12-04T06:33:08.287Z",
       "stale": false,
       "mock": false,
       "error": null
     },
     "noaa": {
-      "oni": 2.51,
+      "oni": 2.73,
       "advisory_status": "El Niño Advisory",
       "la_nina_advisory_active": false,
       "el_nino_advisory_active": true,
@@ -91,11 +91,6 @@
       "el_nino_watch_active": false,
       "tw_drought_probability_3m": 0.14,
       "recent_oni": [
-        {
-          "season": "AMJ",
-          "year": 2026,
-          "oni": 0.95
-        },
         {
           "season": "MJJ",
           "year": 2026,
@@ -115,10 +110,15 @@
           "season": "ASO",
           "year": 2026,
           "oni": 2.51
+        },
+        {
+          "season": "SON",
+          "year": 2026,
+          "oni": 2.73
         }
       ],
-      "date": "ASO 2026",
-      "fetchedAt": "2026-12-03T05:52:17.677Z",
+      "date": "SON 2026",
+      "fetchedAt": "2026-12-04T06:33:08.264Z",
       "stale": false,
       "mock": false,
       "error": null
