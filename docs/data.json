@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T13:46:26.315Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T13:09:05.960Z",
+  "date": "2026-12-22",
   "dataMode": "mixed",
   "mockSources": [
     "taiwan"
@@ -19,7 +19,7 @@
       "mock": true,
       "fetchedAt": null,
       "error": "fetch failed",
-      "lastFetchAttempt": "2026-12-21T13:46:31.210Z"
+      "lastFetchAttempt": "2026-12-22T13:09:11.155Z"
     },
     "usgs": {
       "depth_m": 39.57,
@@ -77,7 +77,7 @@
         }
       ],
       "source_date": "2025-08-28",
-      "fetchedAt": "2026-12-21T13:46:26.744Z",
+      "fetchedAt": "2026-12-22T13:09:06.522Z",
       "stale": false,
       "mock": false,
       "error": null
@@ -118,7 +118,7 @@
         }
       ],
       "date": "SON 2026",
-      "fetchedAt": "2026-12-21T13:46:26.830Z",
+      "fetchedAt": "2026-12-22T13:09:06.454Z",
       "stale": false,
       "mock": false,
       "error": null
